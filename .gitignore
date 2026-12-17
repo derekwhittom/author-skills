@@ -1,0 +1,6 @@
+# Your own filled-in house rules stay private
+HOUSE_RULES.md
+!templates/HOUSE_RULES.md
+!examples/**/HOUSE_RULES.md
+*.zip
+.DS_Store

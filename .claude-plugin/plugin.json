@@ -1,0 +1,8 @@
+{
+  "name": "author-skills",
+  "version": "1.0.0",
+  "description": "Editorial passes, release prep, translation and novella drafting skills for fiction authors, driven by a per-series house-rules file.",
+  "author": { "name": "Derek Whittom" },
+  "license": "MIT",
+  "keywords": ["writing", "fiction", "editing", "self-publishing", "kdp", "translation", "authors"]
+}
